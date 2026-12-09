@@ -1,0 +1,1 @@
+"""Core app: shared infrastructure (health, JWT auth) for Phase 1."""

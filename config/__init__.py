@@ -1,0 +1,1 @@
+"""NEXLOOP EduTech backend project configuration package."""
